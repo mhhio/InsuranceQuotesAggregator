@@ -1,5 +1,6 @@
 package com.lookinsure.quotes.service;
 
+import com.lookinsure.quotes.dto.AggregateResponse;
 import com.lookinsure.quotes.dto.QuoteRequest;
 import com.lookinsure.quotes.dto.QuoteResponse;
 import org.springframework.data.domain.Page;
@@ -16,4 +17,6 @@ public interface QuoteService {
     void delete(Long id);
 
     Page<QuoteResponse> listAll(String coverageType, Pageable pageable);
+
+    AggregateResponse aggregate();
 }

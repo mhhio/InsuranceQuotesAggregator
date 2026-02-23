@@ -26,10 +26,6 @@ spring:
   flyway:
     enabled: false
 
-  cache:
-    type: jcache
-    jcache:
-      provider: org.cache2k.jcache.provider.JCacheProvider
 
 logging:
   level:

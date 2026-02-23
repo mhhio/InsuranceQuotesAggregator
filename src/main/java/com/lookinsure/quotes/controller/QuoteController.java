@@ -1,5 +1,6 @@
 package com.lookinsure.quotes.controller;
 
+import com.lookinsure.quotes.dto.AggregateResponse;
 import com.lookinsure.quotes.dto.QuoteRequest;
 import com.lookinsure.quotes.dto.QuoteResponse;
 import com.lookinsure.quotes.service.QuoteService;
@@ -24,6 +25,11 @@ public class QuoteController {
     @ResponseStatus(HttpStatus.CREATED)
     public QuoteResponse create(@Valid @RequestBody QuoteRequest request) {
         return quoteService.create(request);
+    }
+
+    @GetMapping("/aggregate")
+    public AggregateResponse aggregate() {
+        return quoteService.aggregate();
     }
 
     @GetMapping("/{id}")

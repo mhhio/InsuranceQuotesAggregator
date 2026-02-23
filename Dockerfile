@@ -12,7 +12,8 @@ COPY src ./src
 RUN mvn package -DskipTests -q
 
 # ── Stage 2: Runtime ──────────────────────────────────────────────────────────
-FROM eclipse-temurin:17-jre-alpine AS runtime
+# eclipse-temurin:17-jre-alpine is amd64-only; jammy is multi-arch (amd64 + arm64)
+FROM eclipse-temurin:17-jre-jammy AS runtime
 WORKDIR /app
 
 COPY --from=build /app/target/*.jar app.jar

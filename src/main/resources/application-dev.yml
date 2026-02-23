@@ -14,7 +14,6 @@ spring:
     hibernate:
       ddl-auto: create-drop
     show-sql: true
-    database-platform: org.hibernate.dialect.H2Dialect
 
   # Disable Redis in dev (use cache2k instead)
   autoconfigure:

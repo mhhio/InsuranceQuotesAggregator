@@ -11,6 +11,8 @@ public class BestQuoteItem {
     private BigDecimal lowestPrice;
     private String providerName;
 
+    protected BestQuoteItem() {}
+
     public static BestQuoteItem from(Quote quote) {
         BestQuoteItem item = new BestQuoteItem();
         item.quoteId = quote.getId();

@@ -13,6 +13,8 @@ public class QuoteResponse {
     private ProviderResponse provider;
     private Instant createdAt;
 
+    protected QuoteResponse() {}
+
     public static QuoteResponse from(Quote quote) {
         QuoteResponse dto = new QuoteResponse();
         dto.id = quote.getId();

@@ -7,6 +7,8 @@ public class ProviderResponse {
     private Long id;
     private String name;
 
+    protected ProviderResponse() {}
+
     public static ProviderResponse from(Provider provider) {
         ProviderResponse dto = new ProviderResponse();
         dto.id = provider.getId();

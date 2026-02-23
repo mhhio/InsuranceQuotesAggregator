@@ -7,6 +7,8 @@ public class AggregateResponse {
     private List<BestQuoteItem> bestByPrice;
     private List<QuoteResponse> allSortedByPrice;
 
+    protected AggregateResponse() {}
+
     public AggregateResponse(List<BestQuoteItem> bestByPrice, List<QuoteResponse> allSortedByPrice) {
         this.bestByPrice = bestByPrice;
         this.allSortedByPrice = allSortedByPrice;
